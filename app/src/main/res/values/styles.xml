@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F6F4EC</color>
+    <color name="card">#FFFFFF</color>
+    <color name="primary">#3F6B4A</color>
+    <color name="text_main">#2B332C</color>
+    <color name="text_sub">#5F6B61</color>
+
+    <style name="Theme.PlantCare" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:colorAccent">@color/primary</item>
+        <item name="android:textColorPrimary">@color/text_main</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="PrimaryButton" parent="@android:style/Widget.Material.Button.Colored">
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="TextButton" parent="@android:style/Widget.Material.Button.Borderless">
+        <item name="android:textColor">@color/primary</item>
+    </style>
+</resources>
